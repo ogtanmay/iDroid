@@ -1,0 +1,17 @@
+iDroid Air Open-Source Notices
+
+== AndroidX & Jetpack Compose (Apache License 2.0)
+Copyright 2018-2026 The Android Open Source Project
+Licensed under the Apache License, Version 2.0.
+
+== Kotlin Standard Library & Kotlinx Serialization (Apache License 2.0)
+Copyright 2010-2026 JetBrains s.r.o. and Kotlin Programming Language contributors
+Licensed under the Apache License, Version 2.0.
+
+== Material Icons & Material Design 3 Components (Apache License 2.0)
+Copyright 2020-2026 Google LLC
+Licensed under the Apache License, Version 2.0.
+
+== iDroid Native Kernel, fwprep, & GPU Bridge (GPL-3.0-or-later / MIT / LGPL-3.0-or-later)
+Original iDroid project components from https://github.com/ogtanmay/iDroid.
+Licensed under the GNU General Public License v3.0 or later unless otherwise noted.

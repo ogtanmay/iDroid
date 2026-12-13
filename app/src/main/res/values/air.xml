@@ -1,0 +1,33 @@
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<resources>
+    <string name="air_section_title">Air Performance &amp; Memory</string>
+    <string name="air_section_subtitle">Auto-tuned for %1$s RAM · manual overrides available</string>
+    <string name="air_tier_label">Memory profile</string>
+    <string name="air_tier_2gb">2 GB Ultra Air</string>
+    <string name="air_tier_4gb">4 GB Balanced Air</string>
+    <string name="air_tier_standard">8 GB+ Standard</string>
+    <string name="air_reset_auto">Reset to recommended for this device</string>
+    <string name="air_download_streams">Download connections</string>
+    <string name="air_download_streams_detail">%1$d parallel stream(s) · fewer reduces peak RAM buffers</string>
+    <string name="air_static_splash">Lightweight boot splash</string>
+    <string name="air_static_splash_detail">Use a static crisp Air emblem instead of 60 fps canvas animation</string>
+    <string name="air_flat_watch_case">Lightweight Watch bezel</string>
+    <string name="air_flat_watch_case_detail">Use a flat minimal frame instead of multi-layer 3D Watch geometry</string>
+    <string name="air_low_mem_camera">Low-memory camera mode</string>
+    <string name="air_low_mem_camera_detail">Reuse single preview stream for stills to avoid dual YUV buffers</string>
+    <string name="air_auto_clean">Auto-purge firmware archives</string>
+    <string name="air_auto_clean_detail">Delete downloaded .aea/.dmg/.part files automatically once preparation finishes</string>
+    <string name="air_trim_memory">Free host UI memory now</string>
+    <string name="air_trim_memory_detail">Release cached buffers and compact allocations (%1$d MiB free on host)</string>
+    <string name="air_trimmed_toast">Memory caches trimmed</string>
+
+    <string name="storage_section_title">Storage &amp; Cache Cleaner</string>
+    <string name="storage_total_used">iDroid Air footprint: %1$s (%2$s free on phone)</string>
+    <string name="storage_archives">Firmware archives</string>
+    <string name="storage_rootfs">Prepared root systems</string>
+    <string name="storage_caches">GPU shader cache &amp; logs</string>
+    <string name="storage_clean_now">Clean archives &amp; caches</string>
+    <string name="storage_clean_done">Freed %1$s of firmware archives and caches</string>
+    <string name="storage_nothing_to_clean">No purgeable archives or caches found</string>
+    <string name="runtime_missing_native">Native guest engine libraries (libikernel.so / libfwprep.so) are not bundled in this Android source build. Firmware tools, Air controls, and UI bridges are ready.</string>
+</resources>

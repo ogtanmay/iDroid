@@ -1,0 +1,33 @@
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<resources>
+    <string name="air_section_title">Air 性能与内存控制</string>
+    <string name="air_section_subtitle">已针对 %1$s 内存自动调优 · 支持手动修改</string>
+    <string name="air_tier_label">内存档位</string>
+    <string name="air_tier_2gb">2 GB 极速轻量</string>
+    <string name="air_tier_4gb">4 GB 平衡轻量</string>
+    <string name="air_tier_standard">8 GB+ 标准模式</string>
+    <string name="air_reset_auto">恢复当前设备推荐配置</string>
+    <string name="air_download_streams">并发下载连接数</string>
+    <string name="air_download_streams_detail">%1$d 路并发 · 越少占用峰值内存越低</string>
+    <string name="air_static_splash">轻量静态启动画面</string>
+    <string name="air_static_splash_detail">使用清晰静态徽标替代 60 fps 动画渲染</string>
+    <string name="air_flat_watch_case">轻量平面手表表壳</string>
+    <string name="air_flat_watch_case_detail">使用简洁平面表框替代多层 3D 手表模型</string>
+    <string name="air_low_mem_camera">低内存相机单流模式</string>
+    <string name="air_low_mem_camera_detail">复用预览流拍照，避免双份 YUV 缓冲</string>
+    <string name="air_auto_clean">准备完成后自动清理固件包</string>
+    <string name="air_auto_clean_detail">系统解包完成后自动删除 .aea/.dmg/.part 下载缓存</string>
+    <string name="air_trim_memory">立即释放界面缓存内存</string>
+    <string name="air_trim_memory_detail">回收图形缓冲与后台缓存（当前可用 %1$d MiB）</string>
+    <string name="air_trimmed_toast">已清理内存缓存</string>
+
+    <string name="storage_section_title">存储占用与一键清理</string>
+    <string name="storage_total_used">iDroid Air 已占用 %1$s（手机剩余 %2$s）</string>
+    <string name="storage_archives">固件安装包缓存</string>
+    <string name="storage_rootfs">已准备的客体系统</string>
+    <string name="storage_caches">GPU 着色器缓存与日志</string>
+    <string name="storage_clean_now">清理安装包与缓存</string>
+    <string name="storage_clean_done">已释放 %1$s 空间</string>
+    <string name="storage_nothing_to_clean">没有可清理的安装包或缓存</string>
+    <string name="runtime_missing_native">当前纯 Kotlin 构建未包含原生引擎库（libikernel.so / libfwprep.so）。固件管理、Air 调控与界面桥接均已就绪。</string>
+</resources>
